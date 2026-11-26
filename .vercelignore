@@ -1,0 +1,23 @@
+# Exclude unused heavy raw assets (~145 MB) & dev/scratch files from Vercel deploy
+assets/hypercar/*.glb
+assets/hypercar/*.mp4
+assets/hypercar/*.jpg
+assets/hypercar/LaFerrari-Brack.mp3
+assets/hypercar/LaFerrari-Sound.mp3
+assets/hypercar/LaFerrari-accelerator.mp3
+assets/rpg/
+assets/rpg_v2/
+assets/huy/
+assets/projects/
+scratch/
+test_*.html
+preview_variations.html
+portfolio_huy.html
+cv_master_final.*
+cv_text_export.md
+public/
+node_modules/
+tailwind.config.js
+tailwind.input.css
+package.json
+README.md
